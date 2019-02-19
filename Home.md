@@ -7,4 +7,4 @@
 
 ## 测试
 
-- [啊啊啊aaa](https://github.com/nextZZ010/general-public-reference/wiki/Gen_Z_3006)
+- [部分燃烧器接线箱线号缺失的问题](https://github.com/nextZZ010/general-public-reference/wiki/Gen_Z_3006)

@@ -14,24 +14,24 @@
   长期以来单相交流供电的线号一直只以相线字母冠名。
   （例如操作电源 `R0` `T0`，料位计电源 `LVU` `LVV`，电脑及控制器电源 `U200` `V200`，等等）
   
-  <br>![%图片描述%](img010.png)
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img010.png)
   
 - 而尽管中国国内普遍采用三相交流380V TN-CS系统供电，
   却由于概念和意识的缺乏，除了一部后加设计的内容（如粉尘搅拌缸和沥青电加热罐）以外，
   设备中单相交流供电的线号持续沿用了以相线字母冠名工作零线的错误命名方式。
   
-  <br>![%图片描述%](img020.PNG)
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img020.PNG)
   
 - 在实际的生产实践中，虽然该错误产生的负面影响较小，尚未发生直接影响布线施工或设备运行的情况，
   但由此却造成了对各类装置电源电压的广泛错误理解，十分不利于追加或扩展新的内容，因此必须加以纠正。
   
-  <br>![%图片描述%](img030.PNG)
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img030.PNG)
   
 - 另外，即使仅根据日工本身的命名规则判断，
   也还发现既存有较多的一次侧相名（ `R` `S` `T` ）与二次侧相名（ `U` `V` `W` ）混用，用途仅以数字线号区分，区分模糊混乱的情况。
   此类也属于错误命名，但负面影响较小，暂缓考虑纠正方案，拟在今后逐步纠正。
   
-  <br>![%图片描述%](img040.PNG)
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img040.PNG)
 
 - 下表为一些常见的错误名称和拟纠正后的名称。
 
@@ -53,6 +53,6 @@
 - 由此，可能造成一段时间内两种命名方式并存而带来混乱，特此说明，望谅解。
   （另外，部分电箱和接线盒由于责任范围不明确也不在纠正范围之内）
 
-  <br>![%图片描述%](img050.PNG)  
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img050.PNG)  
 
 <EOF dn="関与糾正単相交流電線号錯誤命名的説明">

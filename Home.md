@@ -12,5 +12,6 @@
 ## 测试
 
 - [燃烧器所用西门子程控器常见报错及处理](https://github.com/nextZZ010/general-public-reference/wiki/Gen_K_226)
+- [关于纠正单相交流电线号错误命名的说明](https://github.com/nextZZ010/general-public-reference/wiki/GEN_K_232)
 - [存料仓门暂定中开动作说明](https://github.com/nextZZ010/general-public-reference/wiki/Gen_Z_3004)
 - [部分燃烧器接线箱线号缺失的问题](https://github.com/nextZZ010/general-public-reference/wiki/Gen_Z_3006)

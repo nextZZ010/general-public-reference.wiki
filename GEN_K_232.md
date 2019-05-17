@@ -14,7 +14,7 @@
   长期以来单相交流供电的线号一直只以相线字母冠名。
   （例如操作电源 `R0` `T0`，料位计电源 `LVU` `LVV`，电脑及控制器电源 `U200` `V200`，等等）
   
-  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img010.png)
+  <br>![%图片描述%](https://github.com/nextZZ010/general-public-reference/blob/master/rsc/png/gen/K_232_/img010.PNG)
   
 - 而尽管中国国内普遍采用三相交流380V TN-CS系统供电，
   却由于概念和意识的缺乏，除了一部后加设计的内容（如粉尘搅拌缸和沥青电加热罐）以外，
